@@ -1,0 +1,25 @@
+# --- 编译产物 ---
+*.o
+*.out
+*.exe
+
+# --- 具体的可执行文件名称 (根据你的Makefile调整) ---
+reactor_server
+client
+server
+app
+
+# --- 运行时生成的日志 ---
+*.log
+*.txt
+
+# --- 编辑器/IDE 生成的临时文件 ---
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store
+
+# --- 库文件 (如果有) ---
+*.a
+*.so
